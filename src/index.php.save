@@ -1,0 +1,173 @@
+<?php
+// index.php
+?> <!DOCTYPE html> <html lang="en"> <head> <meta 
+    charset="UTF-8"> <meta name="viewport" 
+    content="width=device-width, initial-scale=1.0"> 
+    <title>Ant-Ony Meme - Join the Colony of 
+    Resilience</title> <link href="css/style.css" 
+    rel="stylesheet"> <script 
+    src="https://cdn.tailwindcss.com"></script>
+</head> <body class="bg-gray-50"> <!-- Navigation --> 
+<nav class="fixed top-0 w-full bg-white/90 
+backdrop-blur-md z-50 shadow-sm transition-all 
+duration-500">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 
+    flex justify-between items-center h-16">
+        <div class="flex items-center space-x-3"> <div 
+            class="w-10 h-10 bg-green-500 rounded-full 
+            flex items-center justify-center">
+                <span class="text-white font-bold 
+                text-lg">🐜</span>
+            </div> <span class="font-bold text-xl 
+            text-gray-800">Ant-Ony</span>
+        </div> <div class="hidden md:flex space-x-8"> 
+            <a href="#hero" class="nav-link">Home</a> 
+            <a href="#about" class="nav-link">About</a> 
+            <a href="#tokenomics" 
+            class="nav-link">Tokenomics</a> <a 
+            href="#roadmap" 
+            class="nav-link">Roadmap</a>
+        </div> <button class="btn-primary">Buy 
+        ANT</button>
+    </div> </nav> <!-- Hero Section --> <section 
+id="hero" class="gradient-bg min-h-screen flex 
+items-center relative overflow-hidden">
+    <!-- Floating particles --> <?php 
+    for($i=0;$i<15;$i++): ?>
+        <div class="particle" 
+        style="width:<?=rand(3,8)?>px; 
+        height:<?=rand(3,8)?>px; top:<?=rand(0,90)?>%; 
+        left:<?=rand(0,90)?>%; 
+        animation-duration:<?=rand(4,10)?>s;"></div>
+    <?php endfor; ?> <div class="max-w-7xl mx-auto px-4 
+    sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-12 
+    items-center">
+        <div class="text-white space-y-8 hero-text"> 
+            <h1 class="text-5xl lg:text-7xl font-bold 
+            leading-tight">
+                Join the Colony of <span 
+                class="text-yellow-300">Resilience</span>
+            </h1> <p class="text-xl lg:text-2xl 
+            text-green-100 leading-relaxed">
+                Ant-Ony is more than just a meme coin; 
+                it's a testament to humor, hard work, 
+                and the power of community.
+            </p> <div class="flex flex-col sm:flex-row 
+            gap-4">
+                <button class="btn-glow">🚀 Buy 
+                Ant-Ony</button> <button 
+                class="btn-secondary">Learn 
+                More</button>
+            </div> </div> <div class="relative 
+        ant-bounce">
+            <!-- Ant SVG --> <svg viewBox="0 0 300 300" 
+            class="w-80 h-80 mx-auto">
+                <ellipse cx="150" cy="180" rx="40" 
+                ry="60" fill="#8B4513" stroke="#654321" 
+                stroke-width="2"/> <circle cx="150" 
+                cy="100" r="35" fill="#8B4513" 
+                stroke="#654321" stroke-width="2"/> 
+                <circle cx="135" cy="90" r="8" 
+                fill="white"/> <circle cx="165" cy="90" 
+                r="8" fill="white"/> <circle cx="135" 
+                cy="90" r="4" fill="black"/> <circle 
+                cx="165" cy="90" r="4" fill="black"/> 
+                <path d="M 130 110 Q 150 125 170 110" 
+                stroke="black" stroke-width="3" 
+                fill="none"/> <line x1="140" y1="75" 
+                x2="130" y2="55" stroke="#654321" 
+                stroke-width="3"/> <line x1="160" 
+                y1="75" x2="170" y2="55" 
+                stroke="#654321" stroke-width="3"/> 
+                <circle cx="130" cy="55" r="4" 
+                fill="#FF6B6B"/> <circle cx="170" 
+                cy="55" r="4" fill="#FF6B6B"/> <line 
+                x1="120" y1="140" x2="90" y2="120" 
+                stroke="#654321" stroke-width="4"/> 
+                <line x1="180" y1="140" x2="210" 
+                y2="120" stroke="#654321" 
+                stroke-width="4"/> <line x1="130" 
+                y1="220" x2="110" y2="250" 
+                stroke="#654321" stroke-width="4"/> 
+                <line x1="150" y1="225" x2="150" 
+                y2="255" stroke="#654321" 
+                stroke-width="4"/> <line x1="170" 
+                y1="220" x2="190" y2="250" 
+                stroke="#654321" stroke-width="4"/> 
+                <circle cx="85" cy="115" r="8" 
+                fill="#8B4513"/> <rect x="82" y="105" 
+                width="6" height="15" fill="#8B4513"/> 
+                <rect x="200" y="110" width="20" 
+                height="30" rx="3" fill="black"/> <rect 
+                x="202" y="112" width="16" height="20" 
+                fill="#4ADE80"/> <polyline 
+                points="204,128 208,124 212,126 
+                216,120" stroke="white" 
+                stroke-width="1" class="chart-line"/>
+            </svg> <div class="absolute top-10 right-10 
+            coin-spin">
+                <div class="w-12 h-12 bg-yellow-400 
+                rounded-full flex items-center 
+                justify-center font-bold 
+                text-gray-800">ANT</div>
+            </div> </div> </div> </section> <!-- About 
+Section --> <section id="about" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 
+    lg:px-8">
+        <div class="text-center mb-16"> <h2 
+            class="text-4xl lg:text-5xl font-bold 
+            text-gray-800 mb-6">The Ant Who Could!</h2> 
+            <div class="w-24 h-1 bg-green-500 mx-auto 
+            mb-8"></div>
+        </div> <div class="grid lg:grid-cols-2 gap-12 
+        items-center">
+            <div class="space-y-6"> <p class="text-lg 
+                text-gray-600 leading-relaxed">
+                    Meet Ant-Ony, the persistent and 
+                    playful ant who embodies the spirit 
+                    of our community.
+                </p> <p class="text-lg text-gray-600 
+                leading-relaxed">
+                    Ant-Ony represents the small 
+                    investor with big dreams, proving 
+                    that even the smallest can achieve 
+                    greatness.
+                </p> <div class="grid grid-cols-3 gap-6 
+                mt-8">
+                    <div class="text-center"><div 
+                    class="text-3xl mb-2">💪</div><div 
+                    class="font-semibold 
+                    text-gray-800">Persistent</div></div> 
+                    <div class="text-center"><div 
+                    class="text-3xl mb-2">😄</div><div 
+                    class="font-semibold 
+                    text-gray-800">Playful</div></div> 
+                    <div class="text-center"><div 
+                    class="text-3xl mb-2">🤝</div><div 
+                    class="font-semibold 
+                    text-gray-800">Community</div></div>
+                </div> </div> <div class="relative"> 
+                <div class="bg-gradient-to-br 
+                from-green-400 to-green-600 rounded-3xl 
+                p-8 text-white">
+                    <h3 class="text-2xl font-bold 
+                    mb-4">Why Ant-Ony?</h3> <ul 
+                    class="space-y-3">
+                        <li class="flex items-center 
+                        space-x-3"><span 
+                        class="text-yellow-300">✓</span><span>Community-driven 
+                        development</span></li> <li 
+                        class="flex items-center 
+                        space-x-3"><span 
+                        class="text-yellow-300">✓</span><span>Transparent 
+                        tokenomics</span></li> <li 
+                        class="flex items-center 
+                        space-x-3"><span 
+                        class="text-yellow-300">✓</span><span>Long-term 
+                        vision</span></li> <li 
+                        class="flex items-center 
+                        space-x-3"><span 
+                        class="text-yellow-300">✓</span><span>Fun 
+                        and engaging 
+                        ecosystem</span></li>
+                    </ul> </div> </div> </div> </d

@@ -1,9 +1,9 @@
 version: '3.8'
 
 services:
-  antony-site:
+  AntOnyToken:
     build: .
-    container_name: antony_meme_site
+    container_name: antony_token
     ports:
       - "8085:80"   # VPS port 8085 → Apache dalam container port 80
     restart: always
