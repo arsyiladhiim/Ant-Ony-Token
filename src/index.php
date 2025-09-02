@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Antony-Token - The Energetic Ant Cryptocurrency!</title>
+    <title>AntOny - The Energetic Ant Cryptocurrency!</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <style>
         @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap');
@@ -150,26 +150,6 @@
                 <div class="float-animation text-6xl" style="animation-delay: 1s">💎</div>
                 <div class="coin-spin text-6xl" style="animation-delay: 2s">🚀</div>
             </div>
-            
-            <!-- Live Stats -->
-            <!-- <div class="grid grid-cols-2 md:grid-cols-4 gap-4 bg-white bg-opacity-20 backdrop-blur-lg rounded-2xl p-6">
-                <div class="text-center">
-                    <div class="text-2xl font-bold text-white">$0.0001</div>
-                    <div class="text-sm text-white opacity-80">Price</div>
-                </div>
-                <div class="text-center">
-                    <div class="text-2xl font-bold text-green-300">+24.5%</div>
-                    <div class="text-sm text-white opacity-80">24h Change</div>
-                </div>
-                <div class="text-center">
-                    <div class="text-2xl font-bold text-white">$2.5M</div>
-                    <div class="text-sm text-white opacity-80">Market Cap</div>
-                </div>
-                <div class="text-center">
-                    <div class="text-2xl font-bold text-white">15K+</div>
-                    <div class="text-sm text-white opacity-80">Holders</div>
-                </div>
-            </div> -->
         </div>
         
         <!-- Background Decorations -->
@@ -223,32 +203,6 @@
             <div class="text-center mb-20">
                 <h2 class="text-5xl font-bold text-white mb-6">Revolutionary Features 🌟</h2>
                 <p class="text-2xl text-white opacity-90">Ant-powered technology that changes everything!</p>
-            </div>
-            
-            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
-                <div class="bg-white bg-opacity-20 backdrop-blur-lg rounded-2xl p-8 text-center hover:bg-opacity-30 transition-all transform hover:scale-105">
-                    <div class="text-5xl mb-6">⚡</div>
-                    <h3 class="text-2xl font-bold text-white mb-4">Lightning Fast</h3>
-                    <p class="text-white opacity-80 text-lg">Transactions as quick as ants running! Sub-second confirmations for instant trading.</p>
-                </div>
-                
-                <div class="bg-white bg-opacity-20 backdrop-blur-lg rounded-2xl p-8 text-center hover:bg-opacity-30 transition-all transform hover:scale-105">
-                    <div class="text-5xl mb-6">🔒</div>
-                    <h3 class="text-2xl font-bold text-white mb-4">Ultra Secure</h3>
-                    <p class="text-white opacity-80 text-lg">Colony-level security! Advanced encryption and multi-layer protection protocols.</p>
-                </div>
-                
-                <div class="bg-white bg-opacity-20 backdrop-blur-lg rounded-2xl p-8 text-center hover:bg-opacity-30 transition-all transform hover:scale-105">
-                    <div class="text-5xl mb-6">💰</div>
-                    <h3 class="text-2xl font-bold text-white mb-4">Low Fees</h3>
-                    <p class="text-white opacity-80 text-lg">Economical like ants storing food! Minimal transaction costs for maximum profits.</p>
-                </div>
-                
-                <div class="bg-white bg-opacity-20 backdrop-blur-lg rounded-2xl p-8 text-center hover:bg-opacity-30 transition-all transform hover:scale-105">
-                    <div class="text-5xl mb-6">🌍</div>
-                    <h3 class="text-2xl font-bold text-white mb-4">Eco-Friendly</h3>
-                    <p class="text-white opacity-80 text-lg">Green as nature! Carbon-neutral blockchain technology for sustainable future.</p>
-                </div>
             </div>
             
             <!-- Additional Features -->
@@ -359,8 +313,9 @@
                                     <li>✅ Token Launch & DEX Listing</li>
                                     <li>🔄 Community Building 1000+ Members</li>
                                     <li>✅ Website & Social Media</li>
+                                    <li>🔄 Stacking Reward Launch</li>
                                     <li>🔄 Initial Marketing Campaign</li>
-                                    <li>🔄 15M Marketcap Goals</li>
+                                    <li>🔄 15M+ Marketcap</li>
                                 </ul>
                             </div>
                         </div>
