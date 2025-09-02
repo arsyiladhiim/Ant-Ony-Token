@@ -126,7 +126,7 @@
         <div class="max-w-5xl mx-auto relative z-10">
             <div class="text-8xl mb-8 ant-bounce">🐜</div>
             <h1 class="text-5xl md:text-8xl font-bold text-white mb-6 leading-tight">
-                TES PERUBAHAN ke2 KE VPS
+                AntOny
             </h1>
             <p class="text-xl md:text-3xl text-white mb-8 opacity-90 max-w-4xl mx-auto">
                 Small but MIGHTY! 💪<br>
@@ -134,7 +134,7 @@
             </p>
             <div class="flex flex-col md:flex-row gap-6 justify-center items-center mb-16">
                 <button class="bg-white text-orange-600 px-10 py-5 rounded-full font-bold text-xl hover:bg-yellow-100 transform hover:scale-105 transition-all shadow-2xl pulse-glow">
-                    🚀 Buy Antony Now!
+                    🚀 Buy AntOny Now!
                 </button>
                 <button class="border-3 border-white text-white px-10 py-5 rounded-full font-bold text-xl hover:bg-white hover:text-orange-600 transition-all shadow-xl">
                     📊 View Chart
