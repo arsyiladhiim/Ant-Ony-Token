@@ -376,9 +376,9 @@
                             <div class="bg-gradient-to-r from-orange-500 to-red-500 rounded-2xl p-8 shadow-xl">
                                 <h3 class="text-2xl font-bold text-white mb-4">Q4 2025 - Growth Phase 📈</h3>
                                 <ul class="text-white space-y-2">
+                                    <li>🔄 Registered CMC & Coingecko</li>
                                     <li>🔄 Partnership Announcements</li>
                                     <li>🔄 Play-to-Earn Game Launch</li>
-                                    <li>🔄 Staking Platform Launch</li>
                                     <li>🔄 Mobile App Development</li>
                                 </ul>
                             </div>
@@ -391,8 +391,8 @@
                             <div class="bg-gradient-to-r from-purple-500 to-pink-500 rounded-2xl p-8 shadow-xl">
                                 <h3 class="text-2xl font-bold text-white mb-4">Q1 - Q2 2026 - Innovation Phase 🎮</h3>
                                 <ul class="text-white space-y-2">
-                                    <li>⏳ CEX Listings (Major Exchanges)</li>
                                     <li>⏳ NFT Marketplace</li>
+                                    <li>⏳ CEX Listings (Major Exchanges)</li>
                                     <li>⏳ Cross-chain Integration</li>
                                     <li>⏳ DAO Governance Launch</li>
                                 </ul>
