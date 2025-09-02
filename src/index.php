@@ -152,7 +152,7 @@
             </div>
             
             <!-- Live Stats -->
-            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 bg-white bg-opacity-20 backdrop-blur-lg rounded-2xl p-6">
+            <!-- <div class="grid grid-cols-2 md:grid-cols-4 gap-4 bg-white bg-opacity-20 backdrop-blur-lg rounded-2xl p-6">
                 <div class="text-center">
                     <div class="text-2xl font-bold text-white">$0.0001</div>
                     <div class="text-sm text-white opacity-80">Price</div>
@@ -169,7 +169,7 @@
                     <div class="text-2xl font-bold text-white">15K+</div>
                     <div class="text-sm text-white opacity-80">Holders</div>
                 </div>
-            </div>
+            </div> -->
         </div>
         
         <!-- Background Decorations -->
@@ -297,14 +297,6 @@
                         
                         <div class="flex items-center justify-between bg-gray-800 rounded-xl p-6">
                             <div>
-                                <h3 class="text-xl font-bold text-white">Liquidity Pool</h3>
-                                <p class="text-gray-400">Locked for 2 years</p>
-                            </div>
-                            <div class="text-2xl font-bold text-blue-400">40%</div>
-                        </div>
-                        
-                        <div class="flex items-center justify-between bg-gray-800 rounded-xl p-6">
-                            <div>
                                 <h3 class="text-xl font-bold text-white">Community Rewards</h3>
                                 <p class="text-gray-400">Staking & gaming rewards</p>
                             </div>
@@ -316,7 +308,7 @@
                                 <h3 class="text-xl font-bold text-white">Development</h3>
                                 <p class="text-gray-400">Vested over 3 years</p>
                             </div>
-                            <div class="text-2xl font-bold text-purple-400">20%</div>
+                            <div class="text-2xl font-bold text-purple-400">10%</div>
                         </div>
                         
                         <div class="flex items-center justify-between bg-gray-800 rounded-xl p-6">
@@ -362,12 +354,13 @@
                     <div class="flex items-center">
                         <div class="w-1/2 pr-8 text-right">
                             <div class="bg-gradient-to-r from-yellow-400 to-orange-500 rounded-2xl p-8 shadow-xl">
-                                <h3 class="text-2xl font-bold text-white mb-4">Q1 2024 - Launch Phase 🚀</h3>
+                                <h3 class="text-2xl font-bold text-white mb-4">Q3 2025 - Launch Phase 🚀</h3>
                                 <ul class="text-white space-y-2">
                                     <li>✅ Token Launch & DEX Listing</li>
-                                    <li>✅ Community Building</li>
+                                    <li>🔄 Community Building 1000+ Members</li>
                                     <li>✅ Website & Social Media</li>
-                                    <li>✅ Initial Marketing Campaign</li>
+                                    <li>🔄 Initial Marketing Campaign</li>
+                                    <li>🔄 15M Marketcap Goals</li>
                                 </ul>
                             </div>
                         </div>
@@ -381,11 +374,11 @@
                         <div class="w-8 h-8 bg-orange-500 rounded-full border-4 border-white shadow-lg z-10"></div>
                         <div class="w-1/2 pl-8">
                             <div class="bg-gradient-to-r from-orange-500 to-red-500 rounded-2xl p-8 shadow-xl">
-                                <h3 class="text-2xl font-bold text-white mb-4">Q2 2024 - Growth Phase 📈</h3>
+                                <h3 class="text-2xl font-bold text-white mb-4">Q4 2025 - Growth Phase 📈</h3>
                                 <ul class="text-white space-y-2">
-                                    <li>🔄 CEX Listings (Major Exchanges)</li>
-                                    <li>🔄 Staking Platform Launch</li>
                                     <li>🔄 Partnership Announcements</li>
+                                    <li>🔄 Play-to-Earn Game Launch</li>
+                                    <li>🔄 Staking Platform Launch</li>
                                     <li>🔄 Mobile App Development</li>
                                 </ul>
                             </div>
@@ -396,9 +389,9 @@
                     <div class="flex items-center">
                         <div class="w-1/2 pr-8 text-right">
                             <div class="bg-gradient-to-r from-purple-500 to-pink-500 rounded-2xl p-8 shadow-xl">
-                                <h3 class="text-2xl font-bold text-white mb-4">Q3 2024 - Innovation Phase 🎮</h3>
+                                <h3 class="text-2xl font-bold text-white mb-4">Q1 - Q2 2026 - Innovation Phase 🎮</h3>
                                 <ul class="text-white space-y-2">
-                                    <li>⏳ Play-to-Earn Game Launch</li>
+                                    <li>⏳ CEX Listings (Major Exchanges)</li>
                                     <li>⏳ NFT Marketplace</li>
                                     <li>⏳ Cross-chain Integration</li>
                                     <li>⏳ DAO Governance Launch</li>
@@ -415,92 +408,14 @@
                         <div class="w-8 h-8 bg-green-500 rounded-full border-4 border-white shadow-lg z-10"></div>
                         <div class="w-1/2 pl-8">
                             <div class="bg-gradient-to-r from-green-500 to-blue-500 rounded-2xl p-8 shadow-xl">
-                                <h3 class="text-2xl font-bold text-white mb-4">Q4 2024 - Expansion Phase 🌍</h3>
+                                <h3 class="text-2xl font-bold text-white mb-4">Q2 - Q4 2024 - Expansion Phase 🌍</h3>
                                 <ul class="text-white space-y-2">
                                     <li>⏳ Global Marketing Campaign</li>
                                     <li>⏳ Enterprise Partnerships</li>
-                                    <li>⏳ Advanced DeFi Features</li>
-                                    <li>⏳ Metaverse Integration</li>
                                 </ul>
                             </div>
                         </div>
                     </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Community Section -->
-    <section id="community" class="gradient-bg py-24">
-        <div class="container mx-auto px-6">
-            <div class="text-center mb-20">
-                <h2 class="text-5xl font-bold text-white mb-6">Join Our Colony! 🐜</h2>
-                <p class="text-2xl text-white opacity-90">Connect with thousands of ant enthusiasts worldwide!</p>
-            </div>
-            
-            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-16">
-                <a href="#" class="bg-white bg-opacity-20 backdrop-blur-lg rounded-2xl p-8 text-center hover:bg-opacity-30 transition-all transform hover:scale-105 group">
-                    <div class="text-5xl mb-4 group-hover:scale-110 transition-transform">💬</div>
-                    <h3 class="text-2xl font-bold text-white mb-2">Telegram</h3>
-                    <p class="text-white opacity-80">25,000+ Members</p>
-                </a>
-                
-                <a href="#" class="bg-white bg-opacity-20 backdrop-blur-lg rounded-2xl p-8 text-center hover:bg-opacity-30 transition-all transform hover:scale-105 group">
-                    <div class="text-5xl mb-4 group-hover:scale-110 transition-transform">🐦</div>
-                    <h3 class="text-2xl font-bold text-white mb-2">Twitter</h3>
-                    <p class="text-white opacity-80">50,000+ Followers</p>
-                </a>
-                
-                <a href="#" class="bg-white bg-opacity-20 backdrop-blur-lg rounded-2xl p-8 text-center hover:bg-opacity-30 transition-all transform hover:scale-105 group">
-                    <div class="text-5xl mb-4 group-hover:scale-110 transition-transform">💬</div>
-                    <h3 class="text-2xl font-bold text-white mb-2">Discord</h3>
-                    <p class="text-white opacity-80">15,000+ Members</p>
-                </a>
-                
-                <a href="#" class="bg-white bg-opacity-20 backdrop-blur-lg rounded-2xl p-8 text-center hover:bg-opacity-30 transition-all transform hover:scale-105 group">
-                    <div class="text-5xl mb-4 group-hover:scale-110 transition-transform">📺</div>
-                    <h3 class="text-2xl font-bold text-white mb-2">YouTube</h3>
-                    <p class="text-white opacity-80">10,000+ Subscribers</p>
-                </a>
-            </div>
-            
-            <!-- Newsletter Signup -->
-            <div class="bg-white bg-opacity-15 backdrop-blur-lg rounded-3xl p-12 text-center">
-                <h3 class="text-4xl font-bold text-white mb-6">Stay Updated! 📧</h3>
-                <p class="text-xl text-white opacity-90 mb-8">Get the latest news, updates, and exclusive offers directly to your inbox!</p>
-                <div class="flex flex-col md:flex-row gap-4 max-w-md mx-auto">
-                    <input type="email" placeholder="Enter your email..." class="flex-1 px-6 py-4 rounded-full text-gray-800 font-medium focus:outline-none focus:ring-4 focus:ring-yellow-400">
-                    <button class="bg-yellow-400 text-gray-800 px-8 py-4 rounded-full font-bold hover:bg-yellow-300 transition-colors">
-                        Subscribe 🚀
-                    </button>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Stats Section -->
-    <section class="bg-gray-900 py-20">
-        <div class="container mx-auto px-6">
-            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 text-center">
-                <div class="bg-gray-800 rounded-2xl p-8 hover:bg-gray-700 transition-colors">
-                    <div class="text-5xl font-bold text-yellow-400 mb-4">15K+</div>
-                    <p class="text-white text-xl">Active Holders</p>
-                    <p class="text-gray-400">Growing daily! 🐜</p>
-                </div>
-                <div class="bg-gray-800 rounded-2xl p-8 hover:bg-gray-700 transition-colors">
-                    <div class="text-5xl font-bold text-green-400 mb-4">$2.5M</div>
-                    <p class="text-white text-xl">Market Cap</p>
-                    <p class="text-gray-400">Still early! 💎</p>
-                </div>
-                <div class="bg-gray-800 rounded-2xl p-8 hover:bg-gray-700 transition-colors">
-                    <div class="text-5xl font-bold text-blue-400 mb-4">24/7</div>
-                    <p class="text-white text-xl">Active Trading</p>
-                    <p class="text-gray-400">Never sleeps! ⚡</p>
-                </div>
-                <div class="bg-gray-800 rounded-2xl p-8 hover:bg-gray-700 transition-colors">
-                    <div class="text-5xl font-bold text-purple-400 mb-4">100%</div>
-                    <p class="text-white text-xl">Ant Spirit!</p>
-                    <p class="text-gray-400">Pure energy! 🔥</p>
                 </div>
             </div>
         </div>
@@ -527,25 +442,6 @@
                 </button>
             </div>
             
-            <!-- Trust Indicators -->
-            <div class="flex flex-wrap justify-center gap-8 text-white opacity-80">
-                <div class="flex items-center space-x-2">
-                    <span class="text-2xl">🔒</span>
-                    <span class="font-medium">Liquidity Locked</span>
-                </div>
-                <div class="flex items-center space-x-2">
-                    <span class="text-2xl">✅</span>
-                    <span class="font-medium">Contract Verified</span>
-                </div>
-                <div class="flex items-center space-x-2">
-                    <span class="text-2xl">🛡️</span>
-                    <span class="font-medium">Audit Passed</span>
-                </div>
-                <div class="flex items-center space-x-2">
-                    <span class="text-2xl">🤝</span>
-                    <span class="font-medium">Community Owned</span>
-                </div>
-            </div>
         </div>
     </section>
 
@@ -560,7 +456,6 @@
                     </div>
                     <p class="text-gray-400 mb-6">The most energetic cryptocurrency in the world! Join our ant colony and build wealth together.</p>
                     <div class="flex space-x-4">
-                        <a href="#" class="text-white hover:text-yellow-400 transition-colors text-2xl">📱</a>
                         <a href="#" class="text-white hover:text-yellow-400 transition-colors text-2xl">🐦</a>
                         <a href="#" class="text-white hover:text-yellow-400 transition-colors text-2xl">💬</a>
                         <a href="#" class="text-white hover:text-yellow-400 transition-colors text-2xl">📧</a>
@@ -581,8 +476,6 @@
                     <h4 class="text-white font-bold text-lg mb-4">Resources</h4>
                     <ul class="space-y-2">
                         <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Whitepaper</a></li>
-                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Audit Report</a></li>
-                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Brand Kit</a></li>
                         <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Help Center</a></li>
                     </ul>
                 </div>
@@ -600,7 +493,7 @@
             </div>
             
             <div class="border-t border-gray-700 pt-8 text-center">
-                <p class="text-gray-400 mb-4">© 2024 Antony-Token. All rights reserved. Built with ❤️ by the best ant colony!</p>
+                <p class="text-gray-400 mb-4">© 2024 Antony-Token. All rights reserved. Built with ❤️ </p>
                 <p class="text-gray-500 text-sm">
                     Disclaimer: Cryptocurrency investments carry risk. Please do your own research before investing.
                 </p>
