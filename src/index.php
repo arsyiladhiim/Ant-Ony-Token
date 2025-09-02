@@ -108,7 +108,7 @@
         <nav class="flex justify-between items-center">
             <div class="flex items-center space-x-3">
                 <div class="text-4xl ant-bounce">🐜</div>
-                <h1 class="text-2xl font-bold text-white">Antony-Token</h1>
+                <h1 class="text-2xl font-bold text-white">AntOny Token</h1>
             </div>
             <div class="hidden md:flex space-x-6">
                 <a href="#about" class="text-white hover:text-yellow-200 transition-colors font-medium">About</a>
