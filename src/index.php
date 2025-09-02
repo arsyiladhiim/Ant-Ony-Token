@@ -126,7 +126,7 @@
         <div class="max-w-5xl mx-auto relative z-10">
             <div class="text-8xl mb-8 ant-bounce">🐜</div>
             <h1 class="text-5xl md:text-8xl font-bold text-white mb-6 leading-tight">
-                ANTONY-TOKEN
+                Ony Ant
             </h1>
             <p class="text-xl md:text-3xl text-white mb-8 opacity-90 max-w-4xl mx-auto">
                 Small but MIGHTY! 💪<br>
