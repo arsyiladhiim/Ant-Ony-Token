@@ -7,7 +7,7 @@ services:
     ports:
       - "8085:80"   # VPS port 8085 → Apache dalam container port 80
     restart: always
-    mem_limit: 512m   # batas maksimal memory container
-    mem_reservation: 256m  # rekomendasi minimum memory container
+    mem_limit: 256m   # batas maksimal memory container
+    mem_reservation: 128m  # rekomendasi minimum memory container
     volumes:
       - ./src:/var/www/html
